@@ -4,7 +4,7 @@ default: upgrade
 
 icons:
 	@echo "Generating launcher icons..."
-	@dart run launcher_icons
+	@fvm dart run launcher_icons
 	@rm -rf macos/AppIcon.icon
 	@cp -r assets/icons/icon_macos.icon macos/AppIcon.icon
 	@make clean
@@ -12,10 +12,10 @@ icons:
 upgrade:
 	@echo "Upgrading packages..."
 	@make clean
-	@flutter pub upgrade
-	@flutter pub upgrade --major-versions
+	@fvm flutter pub upgrade
+	@fvm flutter pub upgrade --major-versions
 
 clean:
 	@echo "Cleaning the project..."
-	@flutter clean
-	@flutter pub get
+	@fvm flutter clean
+	@fvm flutter pub get

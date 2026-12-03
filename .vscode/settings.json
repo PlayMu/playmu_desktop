@@ -1,12 +1,31 @@
 {
   "cSpell.words": [
     "APPL",
+    "bokeh",
+    "fract",
+    "gamecube",
+    "gaussian",
+    "glsl",
     "josereia",
+    "Joycon",
+    "latin",
     "linux",
+    "Maximizable",
+    "Minimizable",
+    "nintendo",
     "playmu",
     "pubspec",
-    "softyesti"
+    "Screenable",
+    "Sdlk",
+    "sdlx",
+    "smoothstep",
+    "softyesti",
+    "sqlite",
+    "unmaximize",
+    "usbids",
+    "xbox",
+    "xboxone"
   ],
-  "dart.flutterSdkPath": ".fvm/versions/stable",
+  "dart.flutterSdkPath": ".fvm/versions/master",
   "makefile.configureOnOpen": false
 }
