@@ -82,6 +82,6 @@ class WindowServiceImpl extends WindowService {
 
   void _initCheck() {
     if (_window != null) return;
-    throw Exception('Failed to initialize the [WindowService].');
+    throw Exception('Error initializing the [WindowService]');
   }
 }
