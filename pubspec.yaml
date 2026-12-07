@@ -30,15 +30,18 @@ dev_dependencies:
 flutter:
   uses-material-design: true
 
-  assets:
-    - assets/icons/icon_linux.png
-
   fonts:
     - family: Inter
       fonts:
         - asset: assets/fonts/inter/Inter-VariableFont_opsz,wght.ttf
         - asset: assets/fonts/inter/Inter-Italic-VariableFont_opsz,wght.ttf
           style: italic
+
+  assets:
+    - assets/icons/icon_linux.png
+
+  shaders:
+    - assets/shaders/background.frag
 
   licenses:
     - assets/fonts/inter/OFL.txt
