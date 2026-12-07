@@ -2,7 +2,7 @@ import 'package:playmu/services/window/window_service.dart';
 import 'package:window_manager/window_manager.dart';
 
 class WindowServiceImpl extends WindowService {
-  const new({required this.title});
+  const new(this.title);
 
   final String title;
 
