@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_modular/flutter_modular.dart';
+import 'package:playmu/ui/widgets/background/background.dart';
 
 class RootScreen extends StatelessWidget {
   const new({super.key});
@@ -7,5 +8,5 @@ class RootScreen extends StatelessWidget {
   @override
   Widget build(
     BuildContext context,
-  ) => const RouterOutlet();
+  ) => const Background(child: RouterOutlet());
 }
