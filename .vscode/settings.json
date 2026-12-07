@@ -13,6 +13,7 @@
     "Maximizable",
     "Minimizable",
     "nintendo",
+    "opsz",
     "playmu",
     "pubspec",
     "Screenable",
@@ -23,6 +24,7 @@
     "sqlite",
     "unmaximize",
     "usbids",
+    "wght",
     "xbox",
     "xboxone"
   ],
