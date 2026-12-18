@@ -12,6 +12,7 @@ analyzer:
     - pubspec*
 
   errors:
+    cascade_invocations: ignore
     one_member_abstracts: ignore
     public_member_api_docs: ignore
 

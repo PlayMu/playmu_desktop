@@ -1,4 +1,4 @@
-import 'package:playmu/services/service.dart';
+import 'package:playmu/data/services/service.dart';
 
 abstract class WindowService extends Service {
   const new();

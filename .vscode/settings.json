@@ -1,7 +1,10 @@
 {
   "cSpell.words": [
+    "Addrs",
     "APPL",
+    "bluetooth",
     "bokeh",
+    "buildlog",
     "fract",
     "gamecube",
     "gaussian",
@@ -22,7 +25,11 @@
     "smoothstep",
     "softyesti",
     "sqlite",
+    "stringr",
+    "swiftpm",
+    "Symbolication",
     "unmaximize",
+    "unpair",
     "usbids",
     "wght",
     "xbox",

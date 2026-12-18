@@ -1,4 +1,4 @@
-import 'package:playmu/services/window/window_service.dart';
+import 'package:playmu/data/services/window/window_service.dart';
 import 'package:window_manager/window_manager.dart';
 
 class WindowServiceImpl extends WindowService {
